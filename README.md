@@ -1,7 +1,7 @@
 # Indoor CO₂ Steady-State Calculator
 
-A calculator for the steady-state indoor CO₂ concentration of a mechanically or
-naturally ventilated room, classified against the comfort categories of
+A calculator used to measure the steady-state indoor CO₂ concentration of a mechanically or
+naturally ventilated room, categorized according to
 **EN 16798-1:2019**.  
 
 ## About  
